@@ -35,7 +35,9 @@ quote_style = "single"
 [rpc_endpoints]
 base = "${RPC_BASE}"
 polygon = "${RPC_POLYGON}"
+arc = "${RPC_ARC}"
 
 [etherscan]
 base = { key = "${ETHERSCAN_API_KEY}", chain = 8453 }
 polygon = { key = "${ETHERSCAN_API_KEY}", chain = 137 }
+arc = { key = "${ETHERSCAN_API_KEY}", chain = 5042, url = "https://api.etherscan.io/v2/api?chainid=5042" }

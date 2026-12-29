@@ -44,6 +44,7 @@ Docs: <https://documentation.suby.fi> · [Stablecoin payments](https://documenta
 | ------- | ------------------------------------------------------------------------------------------------------------------------- | --------------- |
 | Base    | [`0x1b5cC410042aE2A045ee1b135d46BC7568c0cD61`](https://basescan.org/address/0x1b5cc410042ae2a045ee1b135d46bc7568c0cd61)    | USDC, ETH       |
 | Polygon | [`0xE1ac50e0CeCe63C24Ab24311Be5a6b8eb67bFC2f`](https://polygonscan.com/address/0xe1ac50e0cece63c24ab24311be5a6b8eb67bfc2f) | USDC, USDT, POL |
+| Arc     | [`0x10e8fCE09e9c1F990F9452853d8dBc0cA9c39B0a`](https://arc.etherscan.io/address/0x10e8fce09e9c1f990f9452853d8dbc0ca9c39b0a)   | USDC            |
 
 ### `SubySettlement`
 
